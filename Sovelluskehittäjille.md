@@ -7,4 +7,5 @@ Sovellus on Python 3.12 versiolla kirjoitettu PySide6-sovellus. Sovellus on muok
 `user.py` | Varsinainen ohjelma 
 `user_ui.py` | Sovelluksen käyttöliittymä python-muodossa
 `user.ui` | Sovelluksen käyttöliittymä QtDesingner-muodossa
-`lendingModules
+`lendingModules` | Hakemistossa on sovelluksen käyttämät Python-moduulit
+`uiPictures` | Käyttöliittymään liittyvät kuvatiedostot 
