@@ -17,4 +17,14 @@ Sovellus on **Python 3.12** versiolla kirjoitettu **PySide6**-sovellus. Se on mu
 ## Moduulit 
 Sovellusta varten on luotu moduulit, joita käytetään sekä asiakas- että hallintasovelluksessa. Moduulien nimet ja käyttötarkoitukset ilmenevät seuraavasta taulukosta: 
 
+| Moduulin nimi | Käyttötarkoitus |
+|---|---|
+`dbOperations.py` | Tietokantaoperaattorit: haku, lisäys, käivitys ja poisto
+`cipher.py` | Tietokantayhteyden salasanan salaus ja purkaminen
+`sound.py` | Sovelluksen äänipalautteen tuottamiseen tarkoitetut metodit
+
+## Tarvittavat kirjastot 
+Sovellus käyttää PySide6:n kirjastoja käyttöliittymän tuottamiseen. Tietokantaoperaatiossa käytetään Psycopq2-kirjastoa ja salauksessa cryptography- kirjastoa. Tarkemmat tiedot ilmenevät `requirements.txt` tiedostosta. 
+
+## 
 
