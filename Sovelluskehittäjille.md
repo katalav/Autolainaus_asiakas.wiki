@@ -29,5 +29,4 @@ Sovellus käyttää PySide6:n kirjastoja käyttöliittymän tuottamiseen. Tietok
 ## Toimenpiteet repositorion kloonaamisen jälkeen
 Kun repositorio on kloonattu tai siitä on luotu fork, tehdään ohjelmistoympäristön vaatimat asetukset. Sovellus on kirjoitettu `Python 3.12.3`-versiolla. Sitä varten luodaan virtuaaliympäristä komennolla `python -m venv venv`. Jos koneessa on asennettuna oikea python versio, riittää, että virtuaaliympäristö aktivoidaan komennolla `./Activate.ps1` hakemistossa `venv\scripts`. Jos koneessa on useampia Python-versioita virtuaaliympäristö luodaan komennolla `py -3.12 -m venv venv`. Virtuaali ympäristön aktivoinnin jälkeen on syytä varmistaa tilariviltä, että Visual Stidio Code on ottanut tämän tulkin käyttöön. Jos aktivointi ei onnistu puuttuvien oikeuksien takia, suorita pääkäyttäjä **Powershell**-komento `Set-ExecutionPolicy - ExecutionPolicy RomoteSingned`, joka mahdollistaa paikallisesti tallennettujen PowerShell-skripten suorittamisen.
 
-Kun virtuaaliympäristö on luotu ja otettu käyttöön asennetaan tarvittavat kirjastot komennolla `pip install -r requirements.txt`
-
+Kun virtuaaliympäristö on luotu ja otettu käyttöön, asennetaan tarvittavat kirjastot komennolla `pip install -r requirements.txt`. Sovelluksen toiminta testataan suorittamalla  `user.py`.
